@@ -1,0 +1,13 @@
+{
+  "name": "ms-agent-transformer",
+  "version": "0.1.0",
+  "description": "A Gemini CLI extension to transform Microsoft Agent definitions into Gemini CLI Skills.",
+  "context": "GEMINI.md",
+  "mcpServers": {
+    "transformerServer": {
+      "command": "node",
+      "args": ["${extensionPath}${/}dist${/}index.js"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}
