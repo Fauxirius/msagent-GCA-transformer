@@ -17,11 +17,11 @@ This extension provides a seamless, reliable workflow for migrating agent defini
 1.  Ensure you have the latest version of Gemini CLI.
 2.  Install the extension from its GitHub repository (once published):
     ```bash
-    gemini extensions install <repository-url>
+    gemini extensions install https://github.com/Fauxirius/msagent-GCA-transformer
     ```
 3.  For local development, you can link the extension:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/Fauxirius/msagent-GCA-transformer
     cd ms-agent-transformer
     npm install
     gemini extensions link .
