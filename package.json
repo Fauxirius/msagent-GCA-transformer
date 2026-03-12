@@ -14,8 +14,8 @@
   "keywords": [
     "gemini-cli-extension"
   ],
-  "author": "",
-  "license": "Apache-2.0",
+  "author": "Deepak Yadav",
+  "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
     "zod": "^4.3.6"

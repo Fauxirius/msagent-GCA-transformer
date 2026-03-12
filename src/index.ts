@@ -1,7 +1,7 @@
 /**
  * @license
- * Copyright 2025 Google LLC
- * SPDX-License-Identifier: Apache-2.0
+ * Copyright 2026 Deepak Yadav
+ * SPDX-License-Identifier: MIT
  */
 
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
